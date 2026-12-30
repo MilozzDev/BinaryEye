@@ -10,7 +10,7 @@ public static partial class Program
 {
     internal static class UpdateChecker
     {
-        public const string GITHUB_REPO = "your-username/BinaryEye";
+        public const string GITHUB_REPO = "MilozzDev/BinaryEye";
 
         public static volatile bool HasUpdate = false;
         public static volatile string LatestVersion = "";
