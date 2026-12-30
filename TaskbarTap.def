@@ -1,0 +1,4 @@
+LIBRARY BinaryEye.TaskbarTap
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow   PRIVATE
