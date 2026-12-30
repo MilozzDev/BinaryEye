@@ -12,6 +12,14 @@ Extract both files (BinaryEyeWallpaper.exe and BinaryEye.TaskbarTap.dll) into a 
 
 Run BinaryEyeWallpaper.exe.
 
+Windows SmartScreen & Security
+
+Because the release binaries are not signed with a paid EV code-signing certificate, Windows SmartScreen may warn you on first launch. Click More info -> Run anyway, or build from source using build_local.bat.
+
+SHA-256 checksums are listed on the release page.
+
+Antivirus scanners can occasionally report heuristic false positives on unsigned .exe files; if you do not trust prebuilt binaries, inspect the source code and compile locally.
+
 Features
 
 High-refresh eye engine: procedural binary / HEX / ASCII / custom text eye with smooth gaze tracking, natural blinking, eye reflexes, OLED brightness control, and adaptive idle FPS.
