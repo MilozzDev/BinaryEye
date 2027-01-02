@@ -12,25 +12,29 @@ Extract both files (BinaryEyeWallpaper.exe and BinaryEye.TaskbarTap.dll) into a 
 
 Run BinaryEyeWallpaper.exe.
 
-Windows SmartScreen & Security
+Security, SmartScreen & Privacy
 
-Because the release binaries are not signed with a paid EV code-signing certificate, Windows SmartScreen may warn you on first launch. Click More info -> Run anyway, or build from source using build_local.bat.
+Because this is a free, independent project without a paid EV code-signing certificate, Windows SmartScreen may show an "Unknown publisher" prompt on first launch. Click More info → Run anyway, or build from source using build_local.bat.
 
-SHA-256 checksums are listed on the release page.
+Open source & reproducible: Every line of code is in this repository. If you don't trust prebuilt binaries, inspect the source and compile locally.
 
-Antivirus scanners can occasionally report heuristic false positives on unsigned .exe files; if you do not trust prebuilt binaries, inspect the source code and compile locally.
+Verify your download: SHA-256 checksums are included on each release page. You can verify the hash in PowerShell with Get-FileHash .\BinaryEyeWallpaper.exe.
+
+How taskbar customization works: BinaryEye.TaskbarTap.dll uses the official Windows XAML Diagnostics API (InitializeXamlDiagnosticsEx, the same method used by TranslucentTB) solely on explorer.exe to adjust taskbar opacity and hover animations. All defaults are cleanly restored on exit.
+
+Anti-Cheat Safe: No game memory reading, no GetAsyncKeyState, and no low-level keyboard/mouse hooks. Rendering pauses automatically on occluded monitors during fullscreen games.
+
+Privacy: No telemetry, no analytics, and no account required. All Iris Scanner images are processed 100% locally. The only network request is a single optional check to the GitHub API (releases/latest) to see if a newer version is available.
 
 Features
 
-High-refresh eye engine: procedural binary / HEX / ASCII / custom text eye with smooth gaze tracking, natural blinking, eye reflexes, OLED brightness control, and adaptive idle FPS.
+High-refresh eye engine: Procedural binary / HEX / ASCII / custom text eye with smooth gaze tracking, natural blinking, eye reflexes, OLED brightness control, and adaptive idle FPS.
 
-Iris Scanner (offline): load your own eye photo, remove glare/eyelashes, adjust pupil/iris circles, and save up to 12 scans locally. No images are ever uploaded.
+Iris Scanner (offline): Load your own eye photo, remove glare/eyelashes, adjust pupil/iris circles, and save up to 12 scans locally.
 
-Multi-monitor support: automatic detection for 1, 2, 3, 4+ displays with synchronized gaze mode (Pair of Eyes).
+Multi-monitor support: Automatic detection for 1, 2, 3, 4+ displays with synchronized gaze mode (Pair of Eyes).
 
-Windows 11 taskbar customization: built-in BinaryEye.TaskbarTap.dll (XAML Diagnostics API) for clear/transparent taskbar modes, hover animations, and optional full taskbar hide with automatic restore on exit.
-
-Anti-Cheat Safe: no game memory reading, no GetAsyncKeyState, and no low-level keyboard/mouse hooks. Automatically pauses rendering on occluded monitors during fullscreen games.
+Windows 11 taskbar customization: Clear/transparent taskbar modes, hover animations, and optional full taskbar hide with automatic restore on exit.
 
 Languages: English, Polski, Español, Português (BR), Русский, 简体中文.
 
